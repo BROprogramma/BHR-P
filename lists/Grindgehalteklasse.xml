@@ -10,7 +10,7 @@
 		<Waarde>matigGrindig</Waarde>
 		<IMBRO>v</IMBRO>
 		<IMBROA>v</IMBROA>
-		<Omschrijving>Grind maakt tussen 5 en 15 % van de massa uit. De vervallen waarde grindig is opgegaan in deze waarde.</Omschrijving>
+		<Omschrijving>Grind maakt tussen 5 en 15 % van de massa uit. De vervallen waarde <i>grindig</i> is opgegaan in deze waarde.</Omschrijving>
 	</Grindgehalteklasse>
 	<Grindgehalteklasse>
 		<Waarde>sterkGrindig</Waarde>
@@ -22,7 +22,7 @@
 		<Waarde>grindig</Waarde>
 		<IMBRO>v</IMBRO>
 		<IMBROA>v</IMBROA>
-		<Omschrijving>Grind maakt tussen 5 en 15 % van de massa uit. Deze waarde is vervallen en opgegaan in de waarde matigGrindig. Reden hiervoor is dat 'grindig' onterecht werd geaccepteerd door de Landelijke Voorziening van de BRO.</Omschrijving>
+		<Omschrijving>Grind maakt tussen 5 en 15 % van de massa uit. Deze waarde is vervallen en opgegaan in de waarde <i>matigGrindig</i>. Reden hiervoor is dat <i>grindig</i> onterecht was opgenomen door de Landelijke Voorziening van de BRO.</Omschrijving>
 	</Grindgehalteklasse>
 	<Grindgehalteklasse>
 		<Waarde>onbekend</Waarde>
